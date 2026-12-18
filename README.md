@@ -97,5 +97,7 @@ npm run build
 
 - **Frontend GitHub Repository**: https://github.com/lokeshwaran-rp/Frontend
 - **Backend GitHub Repository**: https://github.com/lokeshwaran-rp/BACKEND
-- **Live Frontend URL**: _Pending Vercel deployment_
-- **Live Backend URL**: _Pending Render deployment_
+- **Live Frontend URL**: https://fsd42-task-execution-frontend.vercel.app
+- **Live Backend URL**: https://dependency-task-execution-backend.onrender.com
+- **Live Backend Health Check**: https://dependency-task-execution-backend.onrender.com/api/health
+- **Live Swagger Docs**: https://dependency-task-execution-backend.onrender.com/swagger-ui/index.html
